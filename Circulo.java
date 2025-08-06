@@ -1,4 +1,6 @@
 public class Circulo {
+
+    // nao guardo mais as coordenadas do centro
     //private double centroX;
     //private double centroY;
 
