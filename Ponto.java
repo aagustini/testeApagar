@@ -1,3 +1,5 @@
+// classe ponto após refatoração
+
 public class Ponto {
     private double coordX;
     private double coordY;
